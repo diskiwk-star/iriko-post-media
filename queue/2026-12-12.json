@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-12",
+  "feed": [
+    {
+      "type": "carousel",
+      "media": [
+        "https://raw.githubusercontent.com/diskiwk-star/iriko-post-media/main/2026-12/2026-12-12_feed_1.png",
+        "https://raw.githubusercontent.com/diskiwk-star/iriko-post-media/main/2026-12/2026-12-12_feed_2.png"
+      ],
+      "caption": "寒い日は、ドロドロで温まる🔥\n\n多度津だけの「濃厚伊吹ドロドロそば」。いりこの旨みをぎゅっと凝縮した、とろっとコクのあるスープが麺にからみます😋\n\nトッピングのバターを落とせばコクがぐんと増して、セルフのいりこ酢をひとまわしすればキリッとすっきり。一杯で二度おいしい味変もおすすめです。\n\n土曜の多度津は朝6:00〜14:00で営業。朝6〜8時は朝メニューのみのご提供で、濃厚ドロドロそばは8時以降にお召し上がりいただけます。体の芯から温まりに来てください🍜\n\n#濃厚ドロドロ #多度津限定 #味変 #伊吹いりこ #いりこラーメン #いりこセンター #多度津 #香川グルメ #讃岐うどん"
+    },
+    {
+      "type": "carousel",
+      "media": [
+        "https://raw.githubusercontent.com/diskiwk-star/iriko-post-media/main/2026-12/2026-12-12_kanonji_feed_1.png",
+        "https://raw.githubusercontent.com/diskiwk-star/iriko-post-media/main/2026-12/2026-12-12_kanonji_feed_2.png",
+        "https://raw.githubusercontent.com/diskiwk-star/iriko-post-media/main/2026-12/2026-12-12_kanonji_feed_3.png"
+      ],
+      "caption": "寒い日は、いりこ出汁であたたまる🍜\n\n観音寺店の定番、澄んだスープの「中華そば」と、いりこをふんだんに使った「濃厚伊吹そば」。どちらも伊吹島のいりこの旨みがしっかり。\n\n濃厚といっても、いりこだから胃にもたれない旨み。寒さが身にしみる朝も昼も、ぽかぽか温まります。\n\n土曜の観音寺も、朝6:00〜14:00で営業しています。お待ちしています☀️\n\n#讃岐うどん #中華そば #濃厚伊吹そば #いりこラーメン #伊吹いりこ #いりこセンター #観音寺 #香川グルメ #観音寺グルメ",
+      "accounts": [
+        "kanonji"
+      ]
+    }
+  ],
+  "story": [
+    {
+      "type": "image",
+      "media": [
+        "https://raw.githubusercontent.com/diskiwk-star/iriko-post-media/main/2026-12/2026-12-12_story_9x16.png"
+      ]
+    },
+    {
+      "type": "image",
+      "media": [
+        "https://raw.githubusercontent.com/diskiwk-star/iriko-post-media/main/2026-12/2026-12-12_kanonji_story_9x16.png"
+      ],
+      "accounts": [
+        "kanonji"
+      ]
+    }
+  ]
+}
