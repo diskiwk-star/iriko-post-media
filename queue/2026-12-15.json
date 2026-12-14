@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-15",
+  "feed": [
+    {
+      "type": "image",
+      "media": [
+        "https://raw.githubusercontent.com/diskiwk-star/iriko-post-media/main/2026-12/2026-12-15_feed_1.png"
+      ],
+      "caption": "🏍️ バイクの聖地、多度津。\n\nバイカー歓迎！バイク乗りの方も、自転車乗りの方も、たくさんの方が訪れてくれています🚲\n\n店先には二輪車エリアがあるので、安心してとめてください。ツーリングやサイクリングのひと休みに、いりこ出汁のあったかい一杯をどうぞ🍜\n\n多度津は朝6:00〜14:00で営業しています。お待ちしています☀️\n\n#バイクの聖地 #バイカー歓迎 #ツーリング #サイクリング #二輪車エリア #伊吹いりこ #いりこセンター #多度津 #香川グルメ #讃岐うどん"
+    },
+    {
+      "type": "carousel",
+      "media": [
+        "https://raw.githubusercontent.com/diskiwk-star/iriko-post-media/main/2026-12/2026-12-15_kanonji_feed_1.png",
+        "https://raw.githubusercontent.com/diskiwk-star/iriko-post-media/main/2026-12/2026-12-15_kanonji_feed_2.png"
+      ],
+      "caption": "🏍️ バイクの聖地、観音寺。\n\nバイカー歓迎！バイク乗りの方も、自転車乗りの方も、たくさんの方が訪れてくれています🚲\n\n駐車場には二輪車エリアがあるので、安心してとめてください。ツーリングやサイクリングのひと休みに、いりこ出汁のあったかい一杯をどうぞ🍜\n\n観音寺は朝6:00〜14:00で営業しています。お待ちしています☀️\n\n#バイクの聖地 #バイカー歓迎 #ツーリング #サイクリング #二輪車エリア #伊吹いりこ #いりこセンター #観音寺 #香川グルメ #讃岐うどん",
+      "accounts": [
+        "kanonji"
+      ]
+    }
+  ],
+  "story": [
+    {
+      "type": "image",
+      "media": [
+        "https://raw.githubusercontent.com/diskiwk-star/iriko-post-media/main/2026-12/2026-12-15_story_9x16.png"
+      ]
+    },
+    {
+      "type": "image",
+      "media": [
+        "https://raw.githubusercontent.com/diskiwk-star/iriko-post-media/main/2026-12/2026-12-15_kanonji_story_9x16.png"
+      ],
+      "accounts": [
+        "kanonji"
+      ]
+    }
+  ]
+}
