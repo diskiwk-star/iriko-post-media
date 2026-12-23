@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-25",
+  "feed": [
+    {
+      "type": "carousel",
+      "media": [
+        "https://raw.githubusercontent.com/diskiwk-star/iriko-post-media/main/2026-12/2026-12-25_feed_1.png",
+        "https://raw.githubusercontent.com/diskiwk-star/iriko-post-media/main/2026-12/2026-12-25_feed_2.png"
+      ],
+      "caption": "📢 年末年始の営業のお知らせ（多度津・根ッCO LABO）\n\n今年も残りわずかになりました。\n年末年始のお休みは、12/30（水）〜1/3（日）の5日間です。\n年内の最終営業日は12/29（火）、年明けは1/4（月）から通常営業します。\n\n営業カレンダーは、1枚目が1月、2枚目が12月です。\n営業日は紺色の●、お休みはオレンジの●です。\n営業時間は6:00〜14:00。お出かけ前にチェックしてくださいね☀️\n\n年越し前のあったかい一杯を、お待ちしています🍜\n\n#営業カレンダー #年末年始 #年末年始休業 #伊吹いりこ #いりこラーメン #いりこセンター #多度津 #香川グルメ #朝ラー #讃岐うどん"
+    },
+    {
+      "type": "carousel",
+      "media": [
+        "https://raw.githubusercontent.com/diskiwk-star/iriko-post-media/main/2026-12/2026-12-25_kanonji_feed_1.png",
+        "https://raw.githubusercontent.com/diskiwk-star/iriko-post-media/main/2026-12/2026-12-25_kanonji_feed_2.png"
+      ],
+      "caption": "📢 年末年始の営業のお知らせ（観音寺店）\n\n今年も残りわずかになりました。\n年末年始のお休みは、12/30（水）〜1/3（日）の5日間です。\n年内の最終営業日は12/29（火）、年明けは1/4（月）から通常営業します。\n\n営業カレンダーは、1枚目が1月、2枚目が12月です。\n営業日は紺色の●、お休みはオレンジの●です。\n営業時間は6:00〜14:00。お出かけ前にチェックしてくださいね☀️\n\n年越し前のあったかい一杯を、お待ちしています🍜\n\n#営業カレンダー #年末年始 #年末年始休業 #伊吹いりこ #いりこラーメン #いりこセンター #観音寺 #香川グルメ #讃岐ラーメン #讃岐うどん",
+      "accounts": [
+        "kanonji"
+      ]
+    }
+  ],
+  "story": [
+    {
+      "type": "image",
+      "media": [
+        "https://raw.githubusercontent.com/diskiwk-star/iriko-post-media/main/2026-12/2026-12-25_story_9x16.png"
+      ]
+    },
+    {
+      "type": "image",
+      "media": [
+        "https://raw.githubusercontent.com/diskiwk-star/iriko-post-media/main/2026-12/2026-12-25_kanonji_story_9x16.png"
+      ],
+      "accounts": [
+        "kanonji"
+      ]
+    }
+  ]
+}
